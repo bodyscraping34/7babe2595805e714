@@ -1,0 +1,9 @@
+Video URL:
+https://bodyscraping34.github.io/player/?list=https://raw.githubusercontent.com/bodyscraping34/7babe2595805e714/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://bodyscraping34.github.io/player/?list=https://raw.githubusercontent.com/bodyscraping34/7babe2595805e714/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Signs-Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/b018e2c9803cf697f39fe96d276d06ff.ass
+  - eng (Dialogue-Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/16cca7b528ac60a1cf81a17fe01e4ee5.ass
